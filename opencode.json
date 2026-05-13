@@ -114,11 +114,6 @@
       "simctl *": "allow"
     }
   },
-  "tui": {
-    "scroll_acceleration": {
-      "enabled": true
-    }
-  },
   "provider": {
     "pioneer": {
       "name": "Pioneer",
@@ -133,6 +128,9 @@
         },
         "claude-opus-4-7": {
           "name": "Claude Opus 4.7"
+        },
+        "qwen/qwen3-32b": {
+          "name": "Qwen 3 32B"
         }
       }
     },
